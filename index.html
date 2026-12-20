@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a101e">
+  <title>Burak Efe Uysal | Portföy</title>
+  <meta name="description" content="Burak Efe Uysal'ın bilgisayar mühendisliği ve Python öğrenme portföyü.">
+  <style>
+:root{color-scheme:dark;--bg:#0a101e;--panel:#111c30;--text:#eef4ff;--muted:#acbbd3;--cyan:#65e5ee;--violet:#a78bfa;--line:#263650}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:radial-gradient(ellipse at 80% 20%,#182246 0,transparent 42%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}#stars{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}.header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}.brand{font-size:1.8rem;font-weight:850;letter-spacing:-.09em}.brand span{color:var(--cyan)}.brand i{color:var(--violet);font-style:normal}nav{display:flex;gap:25px;color:var(--muted);font-size:.92rem}nav a:hover,footer a:hover{color:var(--cyan)}button{border:1px solid var(--line);background:#111b2d;color:var(--muted);border-radius:20px;padding:8px 13px;cursor:pointer;font:inherit;font-size:.78rem}.hero{min-height:480px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:32px;padding:54px 0}.eyebrow,.section-label{font-size:.72rem;font-weight:750;letter-spacing:.15em;color:var(--cyan)}.eyebrow{display:flex;align-items:center;gap:9px}.pulse{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan);animation:blink 2s infinite}h1{font-size:clamp(3rem,6.6vw,5.8rem);line-height:1.05;letter-spacing:-.065em;margin:20px 0 12px}h1 span{background:linear-gradient(100deg,var(--cyan),var(--violet));background-clip:text;-webkit-background-clip:text;color:transparent}.lead{font-size:clamp(1.2rem,2vw,1.65rem);font-weight:650;margin:0 0 12px;line-height:1.35}.muted,.card p{color:var(--muted)}.muted{max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.actions a{padding:11px 18px;border-radius:10px;font-weight:700;transition:transform .2s,box-shadow .2s}.actions a:hover,.project:hover{transform:translateY(-4px);box-shadow:0 8px 28px #65e5ee22}.primary{background:linear-gradient(110deg,var(--cyan),#a8b5ff);color:#091323}.secondary{border:1px solid var(--line);background:#111b2d}.visual{height:340px;position:relative;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;width:80%;aspect-ratio:1;border:1px solid #65e5ee44;border-radius:50%;animation:spin 24s linear infinite;box-shadow:inset 0 0 28px #65e5ee0b}.orbit-b{width:65%;border-color:#a78bfa66;animation-duration:17s;animation-direction:reverse}.orbit-c{width:94%;border-style:dashed;border-color:#a78bfa38;animation-duration:48s}.satellite{position:absolute;width:15px;height:15px;background:var(--cyan);border-radius:50%;box-shadow:0 0 20px var(--cyan);animation:fly 8s linear infinite}.terminal{width:min(88%,370px);border:1px solid #53718b;border-radius:15px;background:linear-gradient(145deg,#17263c,#0b1423);box-shadow:0 16px 60px #0008,0 0 35px #65e5ee18;overflow:hidden;animation:float 5s ease-in-out infinite}.terminal-bar{display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}.terminal-bar b{width:9px;height:9px;border-radius:50%;background:#fa7185}.terminal-bar b:nth-child(2){background:#f6c56d}.terminal-bar b:nth-child(3){background:#65e5ee}.terminal-bar small{margin-left:auto;color:var(--muted);font:11px monospace}.terminal-body{font:clamp(12px,1.6vw,16px)/2 monospace;padding:22px 17px}.terminal-body em{font-style:normal;color:var(--violet)}.terminal-body strong{color:var(--cyan)}.result{color:var(--muted)}.cursor{color:var(--cyan);animation:blink 1s infinite}.section{padding:30px 0 24px}.section h2{font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.04em;margin:4px 0 16px}.card{border:1px solid var(--line);border-radius:17px;background:linear-gradient(125deg,#142036dd,#101a2cee);padding:22px}.skill{display:flex;gap:16px;align-items:center}.icon{display:grid;place-items:center;width:48px;height:48px;border-radius:13px;background:#65e5ee18;color:var(--cyan);font-weight:850}.card h3{margin:0;font-size:1.25rem}.card p{margin:3px 0}.tag{font-size:.75rem;color:var(--cyan);border:1px solid #65e5ee44;border-radius:20px;padding:4px 10px;background:#65e5ee0c}.skill .tag{margin-left:auto}.project{display:block;transition:transform .2s,box-shadow .2s}.project-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.arrow{font-size:1.4rem;color:var(--cyan)}.repo-name{font: .8rem monospace;color:var(--violet);margin-top:15px;overflow-wrap:anywhere}footer{display:flex;justify-content:space-between;color:var(--muted);border-top:1px solid var(--line);padding:22px 0;margin-top:36px!important;font-size:.85rem}.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important;scroll-behavior:auto!important}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes blink{50%{opacity:.35}}@keyframes fly{from{transform:rotate(0deg) translateX(135px)}to{transform:rotate(360deg) translateX(135px)}}
+@media(max-width:740px){.wrap{width:calc(100% - 32px)}.header{flex-wrap:wrap;gap:10px}.header nav{order:3;width:100%;justify-content:space-between;gap:8px}.hero{grid-template-columns:1fr;gap:0;padding:40px 0 10px}.visual{height:260px}.orbit{max-width:240px}.orbit-b{max-width:190px}.orbit-c{max-width:255px}.skill{flex-wrap:wrap}.skill .tag{margin-left:0}.terminal-body{font-size:13px}.section{padding:20px 0}.satellite{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+/* Keep the animated background visible behind page content. */
+#stars{z-index:0}.header,main,footer{position:relative;z-index:1}
+.header{justify-content:space-between}
+.weapon-backdrop{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 75% 25%,#48202c88,transparent 60%)}
+.weapon-backdrop::before,.weapon-backdrop::after{content:"";position:absolute;inset:-280px -360px;background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjgwIiB2aWV3Qm94PSIwIDAgMzYwIDI4MCI+CiAgPGcgZmlsbD0iIzk3MzA0NCIgc3Ryb2tlPSIjZjA3MTc5IiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iLjg1IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NSAzNSkgcm90YXRlKC0yNCA4MCA2NSkiPgogICAgPHBhdGggZD0iTTEwIDI4IEwxNDMgMjggMTUzIDM2IDE1MyA1MiAxMjEgNTYgMTA1IDY0IDkwIDY0IDc4IDEwMyA0OCAxMDMgNjEgNjIgMzkgNjIgMzAgNTIgMTAgNTIgWiIvPgogICAgPHBhdGggZD0iTTkwIDY0IEwxMTEgNjIgMTA3IDc3IDg1IDc5IiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNMjEgMzYgSDEzMiBNNTEgOTAgSDc4IiBmaWxsPSJub25lIi8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E3MzU0NiIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIuMzUiPgogICAgPHBhdGggZD0iTTI0MCAxOTAgbDUwIC01MCA4IC0zIC0zIDggLTUwIDUwIC04IDE3IC03IC03IFogTTIyOSAxODQgbDI1IDI1Ii8+CiAgICA8cGF0aCBkPSJNMTAgMjM4IEgxMDAgTTI2MCA2NCBIMzUwIiBzdHJva2UtZGFzaGFycmF5PSI0IDgiLz4KICA8L2c+Cjwvc3ZnPgo=");background-repeat:repeat;opacity:.42;animation:drift 24s linear infinite}
+.weapon-backdrop::after{opacity:.13;transform:rotate(180deg);animation:drift-back 38s linear infinite}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(360px,280px)}}
+@keyframes drift-back{from{transform:translate(0,0) rotate(180deg)}to{transform:translate(-360px,-280px) rotate(180deg)}}
+@media(prefers-reduced-motion:reduce){.weapon-backdrop::before,.weapon-backdrop::after{animation:none}}
+.paused .weapon-backdrop::before,.paused .weapon-backdrop::after{animation-play-state:paused}
+.weapon-backdrop{background:radial-gradient(ellipse at 75% 25%,#68233199,transparent 65%),linear-gradient(135deg,#190e19,#0a101e 55%,#26121b)}
+.weapon-backdrop::before{opacity:.9;background-size:440px 342px;animation-name:drift-visible}
+.weapon-backdrop::after{opacity:.25;background-size:440px 342px;animation-name:drift-visible-back}
+@keyframes drift-visible{from{transform:translate(0,0)}to{transform:translate(440px,342px)}}
+@keyframes drift-visible-back{from{transform:translate(0,0) rotate(180deg)}to{transform:translate(-440px,-342px) rotate(180deg)}}
+
+</style>
+  
+</head>
+<body>
+  <div class="weapon-backdrop" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="header wrap">
+    <nav aria-label="Ana menü"><a href="#hakkimda">Hakkımda</a><a href="#beceriler">Beceriler</a><a href="#calismalar">Çalışmalar</a></nav>
+    <button id="motion" type="button" aria-pressed="false">Hareketi durdur</button>
+  </header>
+  <main class="wrap" id="baslangic">
+    <section class="hero" id="hakkimda">
+      <div class="intro">
+        <div class="eyebrow"><span class="pulse"></span> BİLGİSAYAR MÜHENDİSLİĞİ ÖĞRENCİSİ</div>
+        <h1>Burak Efe <span>Uysal</span></h1>
+        <p class="muted">Kocaeli Sağlık ve Teknoloji Üniversitesi’nde bilgisayar mühendisliği öğrencisiyim. Python üzerine çalışıyor, ders notlarımı ve uygulama örneklerimi GitHub’da biriktiriyorum.</p>
+        <div class="actions"><a class="primary" href="https://github.com/burakuysal41/bilgisayar-programlama">Çalışmalarımı gör <span aria-hidden="true">↗</span></a><a class="secondary" href="https://github.com/burakuysal41">GitHub profilim</a></div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="satellite"></div>
+        <div class="terminal"><div class="terminal-bar"><b></b><b></b><b></b><small>python · terminal</small></div>
+        <div class="terminal-body"><div><em>&gt;&gt;&gt;</em> <strong>print</strong>("Merhaba!")</div><div class="result">Merhaba!</div><div><em>&gt;&gt;&gt;</em> <span class="cursor">▍</span></div></div></div>
+      </div>
+    </section>
+    <section id="beceriler" class="section"><div class="section-label">01 / BECERİLER</div><h2>Öğrenme araçlarım</h2>
+      <div class="skill card"><div class="icon">Py</div><div><h3>Python</h3><p>Dersler ve kod örnekleri üzerinden pratik yapıyorum.</p></div><span class="tag">Öğreniyorum</span></div>
+    </section>
+    <section id="calismalar" class="section"><div class="section-label">02 / ÇALIŞMALAR</div><h2>Ders arşivim</h2>
+      <a class="project card" href="https://github.com/burakuysal41/bilgisayar-programlama"><div class="project-top"><span class="tag">GitHub deposu</span><span class="arrow">↗</span></div><h3>Bilgisayar Programlama</h3><p>Derslerde işlediğim konuları ve yazdığım örnekleri bir araya getirdiğim çalışma depom.</p><div class="repo-name">burakuysal41 / bilgisayar-programlama</div></a>
+    </section>
+  </main>
+  <footer class="wrap">© <span id="year">2026</span> Burak Efe Uysal <a href="https://github.com/burakuysal41">GitHub ↗</a></footer>
+<script>
+const canvas = document.querySelector('#stars');
+const context = canvas.getContext('2d');
+const motion = document.querySelector('#motion');
+const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+let paused = preference.matches;
+let particles = [];
+let frame = 0;
+let width = 0;
+let height = 0;
+
+function resize() {
+  width = window.innerWidth;
+  height = window.innerHeight;
+  const ratio = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = width * ratio;
+  canvas.height = height * ratio;
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  particles = Array.from({ length: Math.min(85, Math.floor(width / 15)) }, () => ({
+    x: Math.random() * width, y: Math.random() * height,
+    radius: Math.random() * 1.4 + .3, speed: Math.random() * .18 + .04,
+    color: Math.random() > .5 ? '101,229,238' : '167,139,250'
+  }));
+  draw();
+}
+
+function draw() {
+  context.clearRect(0, 0, width, height);
+  for (const p of particles) {
+    context.beginPath();
+    context.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+    context.fillStyle = `rgba(${p.color},.48)`;
+    context.fill();
+    if (!paused) {
+      p.y -= p.speed;
+      if (p.y < 0) { p.y = height; p.x = Math.random() * width; }
+    }
+  }
+}
+
+function animate() {
+  if (paused || document.hidden) { frame = 0; return; }
+  draw();
+  frame = requestAnimationFrame(animate);
+}
+
+function updateMotion() {
+  document.body.classList.toggle('paused', paused);
+  motion.textContent = paused ? 'Hareketi başlat' : 'Hareketi durdur';
+  motion.setAttribute('aria-pressed', String(paused));
+  if (frame) cancelAnimationFrame(frame);
+  frame = 0;
+  if (paused) draw();
+  else if (!document.hidden) frame = requestAnimationFrame(animate);
+}
+
+motion.addEventListener('click', () => { paused = !paused; updateMotion(); });
+preference.addEventListener('change', () => { paused = preference.matches; updateMotion(); });
+document.addEventListener('visibilitychange', updateMotion);
+window.addEventListener('resize', resize);
+document.querySelector('#year').textContent = new Date().getFullYear();
+resize();
+updateMotion();
+
+</script>
+</body>
+</html>
